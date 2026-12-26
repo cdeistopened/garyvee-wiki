@@ -147,6 +147,6 @@ Deliver a **Distribution Schedule** in this format:
 - `Sio8lkFXiMY` - Chiropractic keynote (posting volume, 432 pieces in a day)
 
 ## Reference
-- `references/frameworks/pillar-to-micro-pipeline.md`
-- `references/frameworks/platform-native-formats-2026.md`
-- `references/frameworks/seven-platform-playbook.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/pillar-to-micro-pipeline.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/platform-native-formats-2026.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/seven-platform-playbook.md`

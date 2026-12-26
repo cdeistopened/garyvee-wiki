@@ -150,6 +150,6 @@ Deliver a **Micro Content Extraction Plan** in this format:
 - `yhZDv3dwFyM` - AskGaryVee #38 (micro-content definition + platform psychology)
 
 ## Reference
-- `references/frameworks/64-pieces-of-content-model.md`
-- `references/frameworks/pillar-to-micro-pipeline.md`
-- `references/frameworks/platform-native-formats-2026.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/64-pieces-of-content-model.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/pillar-to-micro-pipeline.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/platform-native-formats-2026.md`

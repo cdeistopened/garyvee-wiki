@@ -162,6 +162,6 @@ Deliver a **Post Performance Scorecard** in this format:
 - `Q7mhzMOA1Go` - Tea with GaryVee (outwork your curiosity, 12 posts isn't enough data)
 
 ## Reference
-- `references/frameworks/day-trading-attention-thesis.md`
-- `references/frameworks/organic-first-ad-testing.md`
-- `references/frameworks/overindex-measurement-guide.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/day-trading-attention-thesis.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/organic-first-ad-testing.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/overindex-measurement-guide.md`

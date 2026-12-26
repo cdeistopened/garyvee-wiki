@@ -110,5 +110,5 @@ This skill feeds directly into `micro-content-extractor`. Once the user has thei
 - `eqwKdUR_p-0` - E-commerce implementation of content model
 
 ## Reference
-- `references/frameworks/64-pieces-of-content-model.md`
-- `references/frameworks/pillar-to-micro-pipeline.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/64-pieces-of-content-model.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/pillar-to-micro-pipeline.md`

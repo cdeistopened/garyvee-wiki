@@ -79,7 +79,7 @@ Gary doesn't deal in vague "post more" advice. This plugin preserves his precisi
 
 This plugin was built by the [Creative Intelligence Agency](https://creativeintel.agency), decomposing Gary's content archive into frameworks using Claude Code's archive decomposer pipeline. Every framework was scored against a 5-test skill-worthiness filter. The 19 highest-scoring became decision skills, organized into 5 playbooks. Every quote traces back to a specific source.
 
-Sources: Jab, Jab, Jab, Right Hook; Crushing It!; Day Trading Attention; The GaryVee Audio Experience; and GaryVee's social content.
+Sources: captions from 103 YouTube videos, 67 from Gary's own channels and 36 from other channels, most of them explaining his methods.
 
 ## Note
 

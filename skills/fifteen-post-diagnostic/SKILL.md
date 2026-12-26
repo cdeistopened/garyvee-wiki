@@ -186,7 +186,7 @@ Based on your diagnosis, here's your content plan for the next 15 days:
 - `Sio8lkFXiMY` - Chiropractic keynote, organic-first content scoring
 
 ## Reference
-- `references/frameworks/content-audit-methodology.md`
-- `references/frameworks/one-second-economy.md`
-- `references/frameworks/jab-jab-jab-right-hook-framework.md`
-- `references/frameworks/selfless-content-examples.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/content-audit-methodology.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/one-second-economy.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/jab-jab-jab-right-hook-framework.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/selfless-content-examples.md`

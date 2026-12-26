@@ -133,5 +133,5 @@ These are starting structures, not copy-paste scripts. Adapt every time.
 - `yamQ2jBB1sU` - $1.80 strategy implementation
 
 ## Reference
-- `references/frameworks/180-strategy-explained.md`
-- `references/frameworks/engagement-before-content.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/180-strategy-explained.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/engagement-before-content.md`

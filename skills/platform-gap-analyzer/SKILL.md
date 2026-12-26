@@ -145,6 +145,6 @@ Deliver a **Platform Gap Report** in this format:
 - `yhZDv3dwFyM` - AskGaryVee #38 (platform psychology, 40-year-old woman on Facebook vs. Pinterest)
 
 ## Reference
-- `references/frameworks/platform-demographics-2026.md`
-- `references/frameworks/content-audit-methodology.md`
-- `references/frameworks/seven-platform-playbook.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/platform-demographics-2026.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/content-audit-methodology.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/seven-platform-playbook.md`

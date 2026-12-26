@@ -1,0 +1,17 @@
+{
+  "name": "garyvee-wiki",
+  "owner": {
+    "name": "Creative Intelligence Agency",
+    "url": "https://creativeintel.agency"
+  },
+  "metadata": {
+    "description": "Ask GaryVee: 20 Claude Code skills and 16 framework guides on content and social media, from 103 YouTube transcripts by and about Gary Vaynerchuk. Unofficial."
+  },
+  "plugins": [
+    {
+      "name": "ask-garyvee",
+      "description": "Ask GaryVee: 20 Claude Code skills and 16 framework guides on content and social media, from 103 YouTube transcripts by and about Gary Vaynerchuk. Unofficial.",
+      "source": "./"
+    }
+  ]
+}

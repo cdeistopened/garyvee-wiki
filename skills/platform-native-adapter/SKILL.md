@@ -143,5 +143,5 @@ Deliver a **Platform Adaptation Brief** in this format:
 - `yHjHVG6mBg0` - Influencer keynote (YouTube Shorts for AEO/GEO)
 
 ## Reference
-- `references/frameworks/platform-native-formats-2026.md`
-- `references/frameworks/64-pieces-of-content-model.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/platform-native-formats-2026.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/64-pieces-of-content-model.md`

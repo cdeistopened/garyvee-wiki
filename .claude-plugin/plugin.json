@@ -1,0 +1,16 @@
+{
+  "name": "ask-garyvee",
+  "description": "Ask GaryVee: 20 Claude Code skills and 16 framework guides on content and social media, from 103 YouTube transcripts by and about Gary Vaynerchuk. Unofficial.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Creative Intelligence Agency",
+    "url": "https://creativeintel.agency"
+  },
+  "homepage": "https://garyvaynerchuk.wiki",
+  "repository": "https://github.com/cdeistopened/garyvee-wiki",
+  "keywords": [
+    "content",
+    "social-media",
+    "marketing"
+  ]
+}

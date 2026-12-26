@@ -134,6 +134,6 @@ This is your defense against disappearing in an AI-first search world.
 - `Q7mhzMOA1Go` - Tea with GaryVee (TikTok Live for community building)
 
 ## Reference
-- `references/frameworks/seven-platform-playbook.md`
-- `references/frameworks/day-trading-attention-thesis.md`
-- `references/frameworks/interest-media-explained.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/seven-platform-playbook.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/day-trading-attention-thesis.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/interest-media-explained.md`

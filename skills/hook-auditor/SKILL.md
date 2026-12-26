@@ -157,5 +157,5 @@ Based on your top-scoring posts, replicate these patterns:
 - `FlcsdCsBR3U` - Hook and content quality discussion
 
 ## Reference
-- `references/frameworks/one-second-economy.md`
-- `references/frameworks/content-audit-methodology.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/one-second-economy.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/content-audit-methodology.md`

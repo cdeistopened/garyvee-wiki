@@ -140,6 +140,6 @@ Deliver a **Community-Driven Content Plan** in this format:
 - `eqwKdUR_p-0` - E-commerce implementation (community feedback loop)
 
 ## Reference
-- `references/frameworks/64-pieces-of-content-model.md`
-- `references/frameworks/pillar-to-micro-pipeline.md`
-- `references/frameworks/content-pyramid-case-studies.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/64-pieces-of-content-model.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/pillar-to-micro-pipeline.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/content-pyramid-case-studies.md`

@@ -141,6 +141,6 @@ When ready to level up:
 - `yHjHVG6mBg0` - Influencer keynote (YouTube Shorts for AEO, multi-platform mandate)
 
 ## Reference
-- `references/frameworks/seven-platform-playbook.md`
-- `references/frameworks/day-trading-attention-thesis.md`
-- `references/frameworks/platform-native-formats-2026.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/seven-platform-playbook.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/day-trading-attention-thesis.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/platform-native-formats-2026.md`

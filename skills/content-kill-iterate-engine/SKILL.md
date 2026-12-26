@@ -132,5 +132,5 @@ Deliver a **Kill/Iterate Decision** in this format:
 - `Sio8lkFXiMY` - Chiropractic keynote (post organic first, creative determines views)
 
 ## Reference
-- `references/frameworks/day-trading-attention-thesis.md`
-- `references/frameworks/organic-first-ad-testing.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/day-trading-attention-thesis.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/organic-first-ad-testing.md`

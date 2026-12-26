@@ -163,6 +163,6 @@ Track these KPIs daily:
 - `Sio8lkFXiMY` - Chiropractic keynote (post organic first, mitigate risk, run media on winners)
 
 ## Reference
-- `references/frameworks/day-trading-attention-thesis.md`
-- `references/frameworks/organic-first-ad-testing.md`
-- `references/frameworks/overindex-measurement-guide.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/day-trading-attention-thesis.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/organic-first-ad-testing.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/overindex-measurement-guide.md`

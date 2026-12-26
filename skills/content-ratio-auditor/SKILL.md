@@ -144,5 +144,5 @@ Deliver a **Jab/Hook Ratio Report** in this format:
 - `FlcsdCsBR3U` - Jab/hook framework application
 
 ## Reference
-- `references/frameworks/jab-jab-jab-right-hook-framework.md`
-- `references/frameworks/selfless-content-examples.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/jab-jab-jab-right-hook-framework.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/selfless-content-examples.md`

@@ -152,5 +152,5 @@ Your next 15 posts should ALL be selfless. Zero hooks, zero self-promotion, zero
 - `FlcsdCsBR3U` - Content selflessness in practice
 
 ## Reference
-- `references/frameworks/selfless-content-examples.md`
-- `references/frameworks/jab-jab-jab-right-hook-framework.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/selfless-content-examples.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/jab-jab-jab-right-hook-framework.md`

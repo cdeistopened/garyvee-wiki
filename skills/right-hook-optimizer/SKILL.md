@@ -155,5 +155,5 @@ Deliver a **Right Hook Assessment** in this format:
 - `FlcsdCsBR3U` - Jab/hook balance in practice
 
 ## Reference
-- `references/frameworks/jab-jab-jab-right-hook-framework.md`
-- `references/frameworks/selfless-content-examples.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/jab-jab-jab-right-hook-framework.md`
+- `${CLAUDE_PLUGIN_ROOT}/references/frameworks/selfless-content-examples.md`

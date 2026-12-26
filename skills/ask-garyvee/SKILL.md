@@ -30,16 +30,15 @@ You route questions about social media strategy, content creation, platform sele
 | "Audit my content" / "Why isn't my content working?" / "Review my posts" | `fifteen-post-diagnostic` | Content Audit |
 | "How many times should I post per day?" / "Build me a content calendar" | `daily-content-calendar-builder` | Content Audit |
 | "My post flopped what should I do?" / "Kill or iterate?" | `content-kill-iterate-engine` | Content Audit |
-| Anything else | Search frameworks + source chunks | Direct |
+| Anything else | Search the framework guides | Direct |
 
 ## How to Route
 
 1. Read the user's question
 2. Match to the routing table above
 3. If match -> read that skill's SKILL.md and follow it exactly
-4. If no match -> search `references/frameworks/` for a relevant article
-5. If still no match -> search the chunk data in `../data/chunks/` by theme
-6. If truly no match -> tell the user what topics GaryVee covers and suggest a starting point
+4. If no match -> search `${CLAUDE_PLUGIN_ROOT}/references/frameworks/` for a relevant article
+5. If still no match -> tell the user what topics GaryVee covers and suggest a starting point
 
 **Default starting point:** When someone says "audit my content" or "help with social media" with no other context, route to `fifteen-post-diagnostic`. It is the fastest path to a complete diagnosis.
 
